@@ -1,0 +1,230 @@
+molecule	gene	start	end	strand	orientation	product	category
+Enterococcus phage vB_OCPT_Bill	gp_1	2	355	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_2	388	636	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_3	698	934	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_4	1143	1703	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_5	1731	2183	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_6	2242	4668	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_7	4741	5034	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_8	5120	5584	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_9	5598	6293	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_10	6568	8295	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_11	8295	9143	reverse	1	"Thioredoxin, phage-associated"	other
+Enterococcus phage vB_OCPT_Bill	gp_12	9156	9704	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_13	9679	9786	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_14	9816	10682	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_15	10693	11196	reverse	1	Phage protein (ACLAME 1554)	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_16	11189	11929	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_17	11926	12570	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_18	12615	12983	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_19	12996	14249	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_20	14337	15275	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_21	15250	15519	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_22	15512	15748	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_23	15853	16299	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_24	16326	17522	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_25	17572	17850	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_26	17918	18535	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_27	18528	18857	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_28	18945	20192	reverse	1	Phage recombinase	recombination
+Enterococcus phage vB_OCPT_Bill	gp_29	20273	21589	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_30	21661	22191	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_31	22315	25251	reverse	1	"DNA polymerase I (EC 2.7.7.7),"	replication
+Enterococcus phage vB_OCPT_Bill	gp_32	25423	25734	reverse	1	Phage integration host factor	recombination
+Enterococcus phage vB_OCPT_Bill	gp_33	25727	26521	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_34	26627	27049	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_35	27046	27183	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_36	27206	27571	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_37	27571	28248	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_38	28241	28888	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_39	28890	29258	reverse	1	Phage protein (ACLAME 1549)	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_40	29251	29562	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_41	29549	29860	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_42	29864	30100	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_43	30100	30981	reverse	1	Deoxyuridine 5'-triphosphate	other
+Enterococcus phage vB_OCPT_Bill	gp_44	30991	32046	reverse	1	Phage DNA primase/helicase	replication
+Enterococcus phage vB_OCPT_Bill	gp_45	32050	32709	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_46	32723	34615	reverse	1	Phage recombination related exonuclease (EC	recombination
+Enterococcus phage vB_OCPT_Bill	gp_47	34727	35014	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_48	34987	36027	reverse	1	Phage recombination exonuclease	recombination
+Enterococcus phage vB_OCPT_Bill	gp_49	36027	36377	reverse	1	Phage DNA helicase	replication
+Enterococcus phage vB_OCPT_Bill	gp_50	36346	37500	reverse	1	Phage DNA helicase	replication
+Enterococcus phage vB_OCPT_Bill	gp_51	37514	39157	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_52	39173	40948	reverse	1	Phage DNA helicase	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_53	40975	41070	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_54	41142	41348	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_55	41426	44746	reverse	1	Phage virulence-associated protein	other
+Enterococcus phage vB_OCPT_Bill	gp_56	44719	44838	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_57	44901	45380	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_58	45542	47962	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_59	47974	48975	reverse	1	Phage baseplate	tail
+Enterococcus phage vB_OCPT_Bill	gp_60	49041	49745	reverse	1	Phage baseplate assembly protein	assembly
+Enterococcus phage vB_OCPT_Bill	gp_61	49732	50268	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_62	50268	50951	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_63	51124	51270	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_64	51289	52017	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_65	52032	54446	reverse	1	Phage capsid and scaffold	capsid
+Enterococcus phage vB_OCPT_Bill	gp_66	54535	61194	reverse	1	Glycerophosphoryl diester phosphodiesterase (EC	tail
+Enterococcus phage vB_OCPT_Bill	gp_67	61239	63755	reverse	1	Secretory antigen SsaA-like protein	other
+Enterococcus phage vB_OCPT_Bill	gp_68	63805	67461	reverse	1	Phage tail tape measure	tail
+Enterococcus phage vB_OCPT_Bill	gp_69	67509	68102	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_70	68158	68631	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_71	68696	68794	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_72	68887	69999	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_73	70090	70512	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_74	70578	72287	reverse	1	Phage tail sheath	tail
+Enterococcus phage vB_OCPT_Bill	gp_75	72291	72530	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_76	72530	73375	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_77	73379	74002	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_78	73995	74867	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_79	74881	75777	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_80	75789	76040	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_81	76138	77559	reverse	1	Phage major capsid protein of Caudovirales	capsid
+Enterococcus phage vB_OCPT_Bill	gp_82	77682	78701	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_83	78701	79489	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_84	79589	81148	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_85	81294	81638	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_86	81768	82712	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_87	82816	83424	reverse	1	Aggregation promoting factor	other
+Enterococcus phage vB_OCPT_Bill	gp_88	83582	84838	reverse	1	Phage N-acetylmuramoyl-L-alanine amidase (EC	other
+Enterococcus phage vB_OCPT_Bill	gp_89	84941	85297	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_90	85298	86125	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_91	86122	86967	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_92	86964	87053	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_93	87211	89046	reverse	1	"Phage terminase, large subunit"	assembly
+Enterococcus phage vB_OCPT_Bill	gp_94	89046	89474	reverse	1	Phage protein (ACLAME 1542)	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_95	89479	89757	reverse	1	Phage protein (ACLAME 1478)	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_96	89777	89986	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_97	89988	90077	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_98	90165	90422	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_99	90462	90809	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_100	90864	91202	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_101	91138	91266	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_102	91415	91642	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_103	91691	91828	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_104	91782	91895	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_105	92150	92293	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_106	92336	92494	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_107	92598	92714	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_108	93203	93298	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_109	93590	93706	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_110	93785	93907	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_111	94054	94152	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_112	94182	94349	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_113	94369	94461	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_114	94680	94826	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_115	94895	95080	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_116	95472	95840	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_117	96119	96238	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_118	96318	96491	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_119	96692	96817	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_120	96947	97171	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_121	97221	97355	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_122	97567	97656	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_123	97698	97820	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_124	97850	99382	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_125	99426	99656	forward	0	Phage repressor	other
+Enterococcus phage vB_OCPT_Bill	gp_126	99757	100062	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_127	100081	100911	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_128	100983	101192	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_129	101343	103514	forward	0	Ribonucleotide reductase of class III	other
+Enterococcus phage vB_OCPT_Bill	gp_130	103582	104379	forward	0	Deoxyadenosine kinase (EC 2.7.1.76) @	other
+Enterococcus phage vB_OCPT_Bill	gp_131	104405	105163	forward	0	"Ribosyl nicotinamide transporter, PnuC-like"	other
+Enterococcus phage vB_OCPT_Bill	gp_132	105156	105395	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_133	105490	105867	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_134	105860	106408	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_135	106405	107142	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_136	107197	108324	forward	0	NadR transcriptional regulator /	other
+Enterococcus phage vB_OCPT_Bill	gp_137	108326	109069	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_138	109099	109428	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_139	109409	109672	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_140	109665	110132	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_141	110206	110955	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_142	110957	111586	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_143	111602	112564	forward	0	Thymidylate synthase (EC 2.1.1.45)	other
+Enterococcus phage vB_OCPT_Bill	gp_144	112564	112857	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_145	112850	113464	forward	0	Ribonucleotide reductase of class III	other
+Enterococcus phage vB_OCPT_Bill	gp_146	113561	114418	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_147	114418	114621	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_148	114694	115098	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_149	115101	115433	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_150	115436	116194	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_151	116197	116754	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_152	116755	116952	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_153	116979	117542	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_154	117556	117732	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_155	117738	117971	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_156	118004	118246	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_157	118243	118665	forward	0	Phage protein (ACLAME 203)	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_158	118668	118880	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_159	118881	119135	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_160	119138	119362	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_161	119362	119712	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_162	119743	120273	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_163	120274	120849	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_164	120846	121454	forward	0	Phosphoesterase	other
+Enterococcus phage vB_OCPT_Bill	gp_165	121451	121708	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_166	121708	122448	forward	0	Serine/threonine protein phosphatase (EC	other
+Enterococcus phage vB_OCPT_Bill	gp_167	122522	122842	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_168	122858	124492	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_169	124568	124831	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_170	124824	125222	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_171	125423	125857	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_172	125857	126153	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_173	126165	126395	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_174	126460	126783	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_175	126783	127133	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_176	127183	127491	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_177	127543	127809	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_178	127806	128657	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_179	128657	129034	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_180	129036	129278	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_181	129278	130018	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_182	130020	130232	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_183	130232	130972	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_184	131060	131248	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_185	131241	132485	forward	0	"RNA-2',3'-PO4:RNA-5'-OH ligase"	other
+Enterococcus phage vB_OCPT_Bill	gp_186	132500	132763	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_187	132776	133165	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_188	133186	133623	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_189	133646	134026	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_190	134026	134190	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_191	134190	134387	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_192	134399	134704	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_193	134757	134933	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_194	134930	135163	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_195	135165	135392	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_196	135393	135611	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_197	135613	135864	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_198	135935	136147	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_199	136144	136296	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_200	136328	136594	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_201	136667	136807	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_202	136887	137111	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_203	137130	137276	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_204	137482	137655	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_205	137712	137828	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_206	138085	138240	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_207	138213	138416	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_208	138431	138610	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_209	138624	138821	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_210	138818	139009	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_211	139009	139326	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_212	139431	139844	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_213	139970	140353	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_214	140328	140438	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_215	140533	140706	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_216	140726	141421	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_217	141508	141744	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_218	141826	142083	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_219	142102	142212	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_220	142209	142652	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_221	142737	142925	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_222	142986	143117	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_223	143239	143514	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_224	143763	143870	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_225	143948	144403	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_226	144496	145140	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_227	145152	145478	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_228	145569	146114	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Bill	gp_229	146114	146860	reverse	1	hypothetical protein	hypothetical

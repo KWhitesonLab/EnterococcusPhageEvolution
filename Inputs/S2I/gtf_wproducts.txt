@@ -1,0 +1,246 @@
+molecule	gene	start	end	strand	orientation	product	category
+Enterococcus phage vB_OCPT_Car	gp_1	3	113	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_2	178	285	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_3	290	436	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_4	687	794	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_5	794	976	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_6	1104	1259	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_7	1326	2417	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_8	2566	2850	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_9	2960	3184	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_10	3248	3478	forward	0	Phage repressor	other
+Enterococcus phage vB_OCPT_Car	gp_11	3569	3874	forward	0	Phage prohead assembly (scaffolding) protein	assembly
+Enterococcus phage vB_OCPT_Car	gp_12	3940	4146	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_13	4273	4515	forward	0	"Glutaredoxin-like protein NrdH, required for"	other
+Enterococcus phage vB_OCPT_Car	gp_14	4518	5108	forward	0	"Ribonucleotide reductase of class Ib (aerobic),"	other
+Enterococcus phage vB_OCPT_Car	gp_15	5250	5768	forward	0	HNH homing endonuclease # Phage intron	recombination
+Enterococcus phage vB_OCPT_Car	gp_16	5921	7075	forward	0	"Ribonucleotide reductase of class Ib (aerobic),"	other
+Enterococcus phage vB_OCPT_Car	gp_17	7213	7302	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_18	7394	8179	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_19	8300	8668	forward	0	"Ribonucleotide reductase of class Ib (aerobic),"	other
+Enterococcus phage vB_OCPT_Car	gp_20	8681	9268	forward	0	"Ribonucleotide reductase of class Ib (aerobic),"	other
+Enterococcus phage vB_OCPT_Car	gp_21	9383	10012	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_22	10155	10301	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_23	10380	10709	forward	0	"Ribonucleotide reductase of class Ib (aerobic),"	other
+Enterococcus phage vB_OCPT_Car	gp_24	10832	11779	forward	0	Thymidylate synthase (EC 2.1.1.45)	other
+Enterococcus phage vB_OCPT_Car	gp_25	11779	11931	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_26	11935	12366	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_27	12363	12593	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_28	12596	13027	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_29	13015	13242	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_30	13235	13696	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_31	13712	14149	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_32	14124	14459	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_33	14470	14724	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_34	14705	14959	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_35	14959	15303	forward	0	"putative adsorption protein, phage related"	tail
+Enterococcus phage vB_OCPT_Car	gp_36	15293	15466	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_37	15557	15745	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_38	15747	16448	forward	0	Phage tail length tape-measure protein T	tail
+Enterococcus phage vB_OCPT_Car	gp_39	16482	16637	forward	0	Phage tail length tape-measure protein T	tail
+Enterococcus phage vB_OCPT_Car	gp_40	16705	17088	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_41	17093	17506	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_42	17587	17799	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_43	17813	17929	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_44	17959	18276	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_45	18289	18900	forward	0	Phosphoesterase	other
+Enterococcus phage vB_OCPT_Car	gp_46	18897	19148	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_47	19152	19631	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_48	19685	20368	forward	0	Serine/threonine protein phosphatase (EC	other
+Enterococcus phage vB_OCPT_Car	gp_49	20459	20896	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_50	20893	21090	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_51	21087	21263	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_52	21277	21738	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_53	21735	21923	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_54	21973	22413	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_55	22442	23149	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_56	23146	23619	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_57	23620	24138	forward	0	Uncharacterized protein COG3236	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_58	24152	24331	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_59	24328	24693	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_60	24807	25007	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_61	25023	25493	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_62	25490	25954	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_63	25957	26499	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_64	26487	26657	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_65	26661	27020	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_66	27013	27405	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_67	27406	27810	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_68	27824	28048	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_69	28092	28283	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_70	28502	28807	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_71	28808	29071	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_72	29064	29375	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_73	29429	29749	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_74	29754	30026	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_75	30056	30283	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_76	30408	30548	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_77	30627	30830	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_78	30901	31149	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_79	31256	31951	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_80	32072	32317	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_81	32398	32637	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_82	32603	32695	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_83	32774	32932	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_84	33000	33308	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_85	33408	33635	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_86	33717	33851	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_87	34575	34715	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_88	34768	34869	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_89	34874	35233	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_90	35246	35437	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_91	35425	35730	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_92	35727	35939	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_93	35933	36130	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_94	36162	36512	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_95	36595	37026	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_96	37093	37527	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_97	37607	37903	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_98	37961	38050	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_99	38047	38217	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_100	38236	38442	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_101	38492	38722	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_102	38806	39012	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_103	39036	39140	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_104	39124	39417	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_105	39476	39616	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_106	39711	40034	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_107	40116	40406	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_108	40484	40783	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_109	41140	41571	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_110	41723	42166	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_111	42178	42819	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_112	42884	43216	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_113	43229	43369	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_114	43386	43628	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_115	43707	43850	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_116	43854	44084	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_117	44077	44454	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_118	44481	44846	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_119	44859	45038	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_120	45035	45328	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_121	45331	45633	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_122	45635	45937	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_123	46064	47137	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_124	47219	48007	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_125	48010	48297	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_126	48309	48560	reverse	1	Phage repressor	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_127	48669	48941	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_128	48931	49101	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_129	49176	49682	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_130	49703	49870	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_131	49969	52242	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_132	52343	52810	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_133	52821	53510	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_134	53557	53655	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_135	53829	55457	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_136	55450	56295	reverse	1	"Thioredoxin, phage-associated"	other
+Enterococcus phage vB_OCPT_Car	gp_137	56400	57257	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_138	57282	57632	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_139	57646	58152	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_140	58142	58882	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_141	58882	59502	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_142	59541	59915	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_143	59927	61210	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_144	61264	62217	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_145	62222	62518	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_146	62625	63068	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_147	63089	64051	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_148	64099	64374	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_149	64435	65049	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_150	65042	65356	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_151	65482	66180	reverse	1	Phage recombinase	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_152	66239	66382	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_153	66395	67234	reverse	1	HNH homing endonuclease # Phage intron	recombination
+Enterococcus phage vB_OCPT_Car	gp_154	67281	67820	reverse	1	Phage recombinase	recombination
+Enterococcus phage vB_OCPT_Car	gp_155	67905	69194	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_156	69250	69792	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_157	69896	70375	reverse	1	"DNA polymerase I (EC 2.7.7.7),"	replication
+Enterococcus phage vB_OCPT_Car	gp_158	70350	70454	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_159	70475	70564	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_160	70749	71411	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_161	71547	73949	reverse	1	"DNA polymerase I (EC 2.7.7.7),"	replication
+Enterococcus phage vB_OCPT_Car	gp_162	74039	74350	reverse	1	Phage integration host factor	recombination
+Enterococcus phage vB_OCPT_Car	gp_163	74343	75137	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_164	75230	75709	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_165	75715	76014	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_166	76016	76684	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_167	76704	77075	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_168	77068	77379	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_169	77366	77674	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_170	77676	77906	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_171	77909	78793	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_172	78819	79451	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_173	79470	80528	reverse	1	Phage DNA primase/helicase	replication
+Enterococcus phage vB_OCPT_Car	gp_174	80529	81194	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_175	81203	83095	reverse	1	Phage recombination related exonuclease (EC	recombination
+Enterococcus phage vB_OCPT_Car	gp_176	83211	84266	reverse	1	Phage recombination exonuclease	recombination
+Enterococcus phage vB_OCPT_Car	gp_177	84266	85738	reverse	1	Phage DNA helicase	replication
+Enterococcus phage vB_OCPT_Car	gp_178	85771	87399	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_179	87427	90471	reverse	1	Phage DNA helicase	replication
+Enterococcus phage vB_OCPT_Car	gp_180	90726	90932	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_181	91009	91971	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_182	92052	95516	reverse	1	Phage virulence-associated protein	other
+Enterococcus phage vB_OCPT_Car	gp_183	95531	96010	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_184	96057	96185	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_185	96182	97582	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_186	97601	98653	reverse	1	Phage baseplate	tail
+Enterococcus phage vB_OCPT_Car	gp_187	98669	99373	reverse	1	Phage baseplate assembly protein	assembly
+Enterococcus phage vB_OCPT_Car	gp_188	99360	99896	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_189	99900	100589	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_190	100556	100651	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_191	100726	100872	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_192	100904	101629	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_193	101623	104034	reverse	1	Phage capsid and scaffold	capsid
+Enterococcus phage vB_OCPT_Car	gp_194	104134	109632	reverse	1	Glycerophosphoryl diester phosphodiesterase (EC	tail
+Enterococcus phage vB_OCPT_Car	gp_195	109697	112882	reverse	1	Secretory antigen SsaA-like protein	other
+Enterococcus phage vB_OCPT_Car	gp_196	112921	116565	reverse	1	Phage tail tape measure	tail
+Enterococcus phage vB_OCPT_Car	gp_197	116610	117185	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_198	117253	117726	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_199	117863	118009	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_200	118006	119112	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_201	119149	119277	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_202	119431	119595	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_203	119613	120005	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_204	120066	121775	reverse	1	Phage tail sheath	tail
+Enterococcus phage vB_OCPT_Car	gp_205	121779	122012	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_206	122012	122857	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_207	122861	123484	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_208	123477	124346	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_209	124364	125263	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_210	125276	125539	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_211	125644	127038	reverse	1	Phage major capsid protein of Caudovirales	capsid
+Enterococcus phage vB_OCPT_Car	gp_212	127179	128132	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_213	128139	128945	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_214	128917	129030	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_215	129040	130698	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_216	130776	131120	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_217	131262	131900	reverse	1	Aggregation promoting factor	other
+Enterococcus phage vB_OCPT_Car	gp_218	132067	132936	reverse	1	Phage N-acetylmuramoyl-L-alanine amidase (EC	other
+Enterococcus phage vB_OCPT_Car	gp_219	133031	133375	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_220	133365	134081	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_221	134186	134974	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_222	135074	135655	reverse	1	"Phage terminase, large subunit"	assembly
+Enterococcus phage vB_OCPT_Car	gp_223	135812	136735	reverse	1	Phage protein (ACLAME 141)	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_224	136928	137035	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_225	137165	137296	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_226	137451	137918	reverse	1	"Phage terminase, large subunit"	assembly
+Enterococcus phage vB_OCPT_Car	gp_227	138076	138582	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_228	138643	138735	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_229	138782	138925	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_230	139085	139282	reverse	1	"Phage terminase, large subunit"	assembly
+Enterococcus phage vB_OCPT_Car	gp_231	139346	140305	reverse	1	Phage protein (ACLAME 141)	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_232	140417	140554	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_233	140625	140813	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_234	140838	140996	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_235	140956	141243	reverse	1	"Phage terminase, large subunit"	assembly
+Enterococcus phage vB_OCPT_Car	gp_236	141243	141671	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_237	141675	141953	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_238	141974	142243	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_239	142360	142620	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_240	142655	142999	forward	0	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_241	143063	143401	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_242	143740	143835	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_243	143888	144043	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_244	144074	144208	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_Car	gp_245	144363	144521	forward	0	hypothetical protein	hypothetical

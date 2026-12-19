@@ -1,0 +1,76 @@
+molecule	gene	start	end	strand	orientation	product	category
+Enterococcus phage vB_OCPT_CCS4	gp_1	62	460	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_2	623	994	reverse	1	Phage-associated homing endonuclease	recombination
+Enterococcus phage vB_OCPT_CCS4	gp_3	994	1200	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_4	1241	1444	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_5	1688	1795	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_6	1764	1853	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_7	1946	2158	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_8	2171	2578	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_9	2578	2763	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_10	2760	3023	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_11	3023	3235	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_12	3325	3480	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_13	3565	3732	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_14	3804	4427	forward	0	Phage tail length tape-measure protein T	tail
+Enterococcus phage vB_OCPT_CCS4	gp_15	4539	4694	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_16	4691	4831	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_17	4831	5058	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_18	5052	5267	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_19	5264	5482	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_20	5479	5640	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_21	5637	5870	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_22	5867	6058	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_23	6159	7739	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_24	7829	7987	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_25	8010	8345	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_26	8345	8470	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_27	8470	8754	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_28	8756	8917	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_29	8919	9128	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_30	9147	9536	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_31	9529	10824	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_32	10821	10997	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_33	11057	11254	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_34	11267	11455	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_35	11467	12207	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_36	12358	12564	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_37	12721	13287	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_38	13289	13495	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_39	13492	13971	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_40	13982	14758	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_41	14734	14922	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_42	14912	15730	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_43	15731	16024	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_44	16025	16270	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_45	16348	17055	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_46	17126	17350	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_47	17386	19677	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_48	19740	19967	forward	0	Glutaredoxin	other
+Enterococcus phage vB_OCPT_CCS4	gp_49	20057	21154	reverse	1	"Phage lysin, N-acetylmuramoyl-L-alanine amidase"	other
+Enterococcus phage vB_OCPT_CCS4	gp_50	21151	21387	reverse	1	Phage holin	other
+Enterococcus phage vB_OCPT_CCS4	gp_51	21402	21647	reverse	1	Phage tail fiber	tail
+Enterococcus phage vB_OCPT_CCS4	gp_52	21612	21716	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_53	21826	24207	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_54	24219	26309	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_55	26388	30758	reverse	1	Phage tail tape measure	tail
+Enterococcus phage vB_OCPT_CCS4	gp_56	30897	31076	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_57	31015	31326	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_58	31385	31522	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_59	31506	32072	reverse	1	Phage major tail protein	tail
+Enterococcus phage vB_OCPT_CCS4	gp_60	32151	32516	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_61	32513	32920	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_62	32917	33255	reverse	1	Phage protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_63	33224	33520	reverse	1	Phage DNA packaging protein	other
+Enterococcus phage vB_OCPT_CCS4	gp_64	33564	33764	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_65	33889	35142	reverse	1	Phage major capsid protein of Caudovirales	capsid
+Enterococcus phage vB_OCPT_CCS4	gp_66	35212	35799	reverse	1	Phage maturation protease	other
+Enterococcus phage vB_OCPT_CCS4	gp_67	35762	36913	reverse	1	Phage portal (connector) protein	capsid
+Enterococcus phage vB_OCPT_CCS4	gp_68	36918	37082	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_69	37153	38877	reverse	1	"Phage terminase, large subunit"	assembly
+Enterococcus phage vB_OCPT_CCS4	gp_70	38933	39070	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_71	39071	39160	forward	0	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_72	39248	39727	reverse	1	Phage Terminase Small Subunit	assembly
+Enterococcus phage vB_OCPT_CCS4	gp_73	39724	40059	reverse	1	putative endodeoxyribonuclease	other
+Enterococcus phage vB_OCPT_CCS4	gp_74	40074	40226	reverse	1	hypothetical protein	hypothetical
+Enterococcus phage vB_OCPT_CCS4	gp_75	40265	40408	reverse	1	hypothetical protein	hypothetical

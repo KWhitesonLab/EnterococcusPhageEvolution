@@ -1,0 +1,244 @@
+molecule	gene	start	end	strand	orientation	product	category
+Enterococcus phage vB_OCPT_Bob	gp_1	1	1032	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_2	1110	1454	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_3	1596	2234	reverse	1	Aggregation promoting factor	other
+Enterococcus phage vB_OCPT_Bob	gp_4	2401	3270	reverse	1	Phage N-acetylmuramoyl-L-alanine amidase (EC	enzyme
+Enterococcus phage vB_OCPT_Bob	gp_5	3364	3708	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_6	3698	4414	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_7	4519	5307	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_8	5407	6171	reverse	1	"Phage terminase, large subunit"	assembly
+Enterococcus phage vB_OCPT_Bob	gp_9	6282	7220	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_10	7466	8527	reverse	1	"Phage terminase, large subunit"	assembly
+Enterococcus phage vB_OCPT_Bob	gp_11	8527	8955	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_12	8959	9237	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_13	9258	9527	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_14	9644	9904	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_15	9939	10283	forward	0	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_16	10347	10685	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_17	10800	10892	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_18	10958	11080	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_19	11189	11344	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_20	11375	11509	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_21	11660	11782	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_22	11739	11840	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_23	12135	12227	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_24	12317	12439	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_25	12670	12765	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_26	13323	13445	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_27	13484	13618	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_28	13623	13769	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_29	14437	14592	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_30	14659	15750	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_31	15899	16183	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_32	16293	16517	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_33	16581	16811	forward	0	Phage repressor	NA
+Enterococcus phage vB_OCPT_Bob	gp_34	16902	17207	forward	0	Phage prohead assembly (scaffolding) protein	assembly
+Enterococcus phage vB_OCPT_Bob	gp_35	17273	17479	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_36	17606	17848	forward	0	"Glutaredoxin-like protein NrdH, required for"	other
+Enterococcus phage vB_OCPT_Bob	gp_37	17851	18981	forward	0	"Ribonucleotide reductase of class Ib (aerobic),"	enzyme
+Enterococcus phage vB_OCPT_Bob	gp_38	19147	19863	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_39	20077	21084	forward	0	"Ribonucleotide reductase of class Ib (aerobic),"	enzyme
+Enterococcus phage vB_OCPT_Bob	gp_40	21097	22080	forward	0	"Ribonucleotide reductase of class Ib (aerobic),"	enzyme
+Enterococcus phage vB_OCPT_Bob	gp_41	22203	23150	forward	0	Thymidylate synthase (EC 2.1.1.45)	enzyme
+Enterococcus phage vB_OCPT_Bob	gp_42	23150	23302	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_43	23306	23737	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_44	23734	23964	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_45	23967	24398	forward	0	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_46	24386	24613	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_47	24606	25067	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_48	25083	25520	forward	0	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_49	25495	25830	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_50	25841	26095	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_51	26076	26330	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_52	26330	26674	forward	0	"putative adsorption protein, phage related"	tail
+Enterococcus phage vB_OCPT_Bob	gp_53	26664	26837	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_54	26927	27115	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_55	27117	27818	forward	0	Phage tail length tape-measure protein T	tail
+Enterococcus phage vB_OCPT_Bob	gp_56	27852	28007	forward	0	Phage tail length tape-measure protein T	tail
+Enterococcus phage vB_OCPT_Bob	gp_57	28075	28458	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_58	28463	28876	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_59	28957	29169	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_60	29183	29299	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_61	29329	29646	forward	0	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_62	29657	30268	forward	0	Phosphoesterase	enzyme
+Enterococcus phage vB_OCPT_Bob	gp_63	30265	30516	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_64	30520	30999	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_65	31053	31736	forward	0	Serine/threonine protein phosphatase (EC	enzyme
+Enterococcus phage vB_OCPT_Bob	gp_66	31824	32264	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_67	32261	32455	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_68	32452	32628	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_69	32642	33103	forward	0	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_70	33100	33288	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_71	33338	33778	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_72	33807	34514	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_73	34511	34984	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_74	34985	35503	forward	0	Uncharacterized protein COG3236	NA
+Enterococcus phage vB_OCPT_Bob	gp_75	35514	35696	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_76	35693	36058	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_77	36153	36245	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_78	36261	36731	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_79	36728	37192	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_80	37195	37737	forward	0	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_81	37725	37895	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_82	37899	38258	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_83	38251	38643	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_84	38644	39168	forward	0	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_85	39181	39429	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_86	39442	39957	forward	0	Phage protein (ACLAME 82)	NA
+Enterococcus phage vB_OCPT_Bob	gp_87	39957	40154	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_88	40166	40543	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_89	40544	40948	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_90	40962	41186	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_91	41230	41421	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_92	41640	41945	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_93	41946	42209	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_94	42202	42513	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_95	42567	42878	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_96	42901	43185	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_97	43376	43486	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_98	43426	44364	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_99	44373	44489	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_100	44503	44697	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_101	44768	45016	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_102	45123	45818	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_103	45939	46184	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_104	46265	46504	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_105	46470	46562	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_106	46641	46799	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_107	46867	47175	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_108	47275	47502	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_109	47584	47718	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_110	47796	47969	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_111	48051	48227	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_112	48242	48442	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_113	49153	49260	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_114	49331	49432	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_115	49437	49796	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_116	49809	50000	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_117	50029	50241	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_118	50235	50432	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_119	50464	50814	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_120	50886	51182	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_121	51327	51497	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_122	51516	51722	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_123	51773	52015	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_124	52083	52328	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_125	52411	52617	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_126	52724	53017	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_127	53099	53326	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_128	53398	53676	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_129	53735	53875	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_130	53971	54294	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_131	54377	54667	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_132	54745	55044	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_133	55037	55207	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_134	55226	55333	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_135	55401	55832	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_136	55984	56427	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_137	56439	57080	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_138	57096	57290	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_139	57303	57443	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_140	57461	57703	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_141	57781	58410	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_142	58423	59181	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_143	59178	59366	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_144	59384	59611	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_145	59608	59982	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_146	59986	60216	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_147	60209	60586	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_148	60613	60966	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_149	60979	61158	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_150	61155	61448	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_151	61451	61753	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_152	61755	62057	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_153	62182	63255	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_154	63338	64126	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_155	64129	64416	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_156	64429	64680	reverse	1	Phage repressor	other
+Enterococcus phage vB_OCPT_Bob	gp_157	64788	65060	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_158	65050	65220	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_159	65222	65326	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_160	65398	65904	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_161	65926	66102	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_162	66192	68471	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_163	68571	69038	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_164	69049	69738	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_165	69563	69766	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_166	70048	71685	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_167	71678	72523	reverse	1	"Thioredoxin, phage-associated"	other
+Enterococcus phage vB_OCPT_Bob	gp_168	72627	73484	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_169	73509	73859	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_170	73873	74379	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_171	74369	75109	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_172	75109	75729	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_173	75768	76142	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_174	76154	77437	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_175	77491	78444	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_176	78441	78746	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_177	78785	78877	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_178	78852	79295	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_179	79316	80278	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_180	80326	80601	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_181	80662	81276	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_182	81269	81583	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_183	81709	82956	reverse	1	Phage recombinase	recombination
+Enterococcus phage vB_OCPT_Bob	gp_184	83041	84330	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_185	84391	84930	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_186	85032	85511	reverse	1	"DNA polymerase I (EC 2.7.7.7),"	replication
+Enterococcus phage vB_OCPT_Bob	gp_187	85492	85590	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_188	85611	85700	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_189	85885	86547	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_190	86683	88995	reverse	1	"DNA polymerase I (EC 2.7.7.7),"	NA
+Enterococcus phage vB_OCPT_Bob	gp_191	89106	89207	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_192	89175	89486	reverse	1	Phage integration host factor	integration
+Enterococcus phage vB_OCPT_Bob	gp_193	89479	90273	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_194	90366	90845	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_195	90851	91150	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_196	91152	91820	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_197	91840	92211	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_198	92204	92515	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_199	92502	92810	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_200	92812	93042	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_201	93045	93929	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_202	93955	94587	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_203	94603	95661	reverse	1	Phage DNA primase/helicase	replication
+Enterococcus phage vB_OCPT_Bob	gp_204	95662	96327	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_205	96336	98228	reverse	1	Phage recombination related exonuclease (EC	recombination
+Enterococcus phage vB_OCPT_Bob	gp_206	98344	99399	reverse	1	Phage recombination exonuclease	recombination
+Enterococcus phage vB_OCPT_Bob	gp_207	99399	100871	reverse	1	Phage DNA helicase	replication
+Enterococcus phage vB_OCPT_Bob	gp_208	100904	102532	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_209	102560	104332	reverse	1	Phage DNA helicase	replication
+Enterococcus phage vB_OCPT_Bob	gp_210	104587	104793	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_211	104870	105823	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_212	105920	109384	reverse	1	Phage virulence-associated protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_213	109399	109878	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_214	109925	110053	forward	0	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_215	110050	111450	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_216	111469	112521	reverse	1	Phage baseplate	baseplate
+Enterococcus phage vB_OCPT_Bob	gp_217	112537	113241	reverse	1	Phage baseplate assembly protein	baseplate
+Enterococcus phage vB_OCPT_Bob	gp_218	113228	113764	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_219	113768	114457	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_220	114424	114519	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_221	114594	114740	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_222	114772	115497	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_223	115491	117902	reverse	1	Phage capsid and scaffold	capsid
+Enterococcus phage vB_OCPT_Bob	gp_224	118002	123500	reverse	1	Glycerophosphoryl diester phosphodiesterase (EC	tail
+Enterococcus phage vB_OCPT_Bob	gp_225	123565	126750	reverse	1	Secretory antigen SsaA-like protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_226	126789	130433	reverse	1	Phage tail tape measure	tail
+Enterococcus phage vB_OCPT_Bob	gp_227	130478	131053	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_228	131121	131594	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_229	131731	131877	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_230	131891	132727	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_231	132851	133273	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_232	133334	135043	reverse	1	Phage tail sheath	tail
+Enterococcus phage vB_OCPT_Bob	gp_233	135047	135280	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_234	135280	136125	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_235	136129	136752	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_236	136745	137614	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_237	137632	138531	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_238	138544	138807	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_239	138912	140306	reverse	1	Phage major capsid protein of Caudovirales	capsid
+Enterococcus phage vB_OCPT_Bob	gp_240	140447	141373	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_241	141380	142186	reverse	1	Phage protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_242	142158	142271	reverse	1	hypothetical protein	NA
+Enterococcus phage vB_OCPT_Bob	gp_243	142278	142907	reverse	1	Phage protein	NA
