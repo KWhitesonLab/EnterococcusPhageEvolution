@@ -10,7 +10,6 @@
 # Similar phage communities
 # Relies on the list of samples/times for the "sisters" (original designation before switching to "Similar" in the final manuscript).
 
-# 
 # The following is run in each folder for each time point containing the trimmed reads for each of the "Similar" (Sister) communities (S1M, S1I, S2M, S2I, S3M, S3I). This block aligns the reads with bwa mem to a concatenated reference.
 reference="combined_ref_unmasked.fa"
 

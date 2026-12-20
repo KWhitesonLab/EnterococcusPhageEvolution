@@ -17,7 +17,6 @@ covtimemat = character()
 for(i in 1:length(poplist)){
 	setwd(poplist[i])
 	filelist = dir(pattern='_on_combo.*.sort.depth')
-	#tempsamples = str_extract(filelist, '[CS][123][IM]')
 	temptime = timelist[i]
 	for(j in 1:length(filelist)){
 		tempdepth = read.table(filelist[j])
@@ -51,13 +50,13 @@ covtimemat[,2] = factor(covtimemat[,2], levels = paste0('t',c(0,1,2,3,4,5,10,15,
 covtimemat[,3] = factor(covtimemat[,3], levels = c('Bob','Car','Bill','CCS4','SDS1'))
 covtimemat[,4] = as.numeric(covtimemat[,4])
 
-#To get the t0 into the other plots, let's make copies of each, one relabeled with I and one with M, since it is the same
+#To get the t0 into the other plots, we make copies of each, one relabeled with I and one with M, since it is the same
 covtimemat$Sample[covtimemat$Sample%in%c('C1','C2','C3','S1','S2','S3')] = paste0(covtimemat$Sample[covtimemat$Sample%in%c('C1','C2','C3','S1','S2','S3')],'I')
 temp = subset(covtimemat, Time=='t0')
 temp$Sample = str_replace_all(temp$Sample, 'I','M')
 covtimemat = rbind(covtimemat, temp)
 
-#Last, correct the label scheme to match the final version used for the manuscript. C -> D. I -> P
+#Next, correct the label scheme to match the final version used for the manuscript. C -> D. I -> P
 covtimemat$Sample = as.character(covtimemat$Sample)
 covtimemat$Sample = str_replace(covtimemat$Sample, 'C', 'D')
 covtimemat$Sample = str_replace(covtimemat$Sample, 'I', 'P')

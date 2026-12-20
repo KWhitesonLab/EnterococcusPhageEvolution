@@ -17,7 +17,7 @@ for(i in 2:length(filelist)){
 }
 
 bobcardf$drop = 0
-bobcardf$drop[bobcardf$Sample=='S2M'&bobcardf$Time=='5']=1  #We will exclude S2M Time 5 as it is a very strange outlier that might be overstating an the prevalence of an artifact in the alignment.
+bobcardf$drop[bobcardf$Sample=='S2M'&bobcardf$Time=='5']=1  #We exclude S2M Time 5 as it is an unusual strange outlier that might be overstating an the prevalence of an artifact in the alignment.
 
 filelist = dir(pattern='Bob2_Bill')
 bobbilldf = read.csv(filelist[1], header=T, sep='\t')
@@ -115,7 +115,6 @@ col_fun_alt = c(
 	'D2P' = colrange[5],
 	'D3P' = colrange[7]
 )
-#counts for supplement. Frequencies for main text
 
 #Set the sample ID for the t0 to just "t0"
 allrecdf$SampleAlt = as.character(allrecdf$Sample)
@@ -241,7 +240,6 @@ samplelist2 = c('C1M','C2M','C3M','C1I','C2I','C3I')
 
 setwd("/mnt/d/Research/WhitesonCollab/Data/RawReads/sisters_t1")
 
-#Note: the files are longer than some previous steps and the for loops below will be a bit slow.
 rec.df = read.table(paste0(samplelist[1],"_Bob2_Car_recombinant_discordant_depth.txt")) %>% mutate(sample=samplelist[1], time = 't1')
 for(i in 2:length(samplelist)){
 	temp = read.table(paste0(samplelist[i],"_Bob2_Car_recombinant_discordant_depth.txt")) %>% mutate(sample=samplelist[i], time = 't1')
@@ -272,7 +270,7 @@ for(i in 1:length(samplelist)){
 	}
 }
 
-#Prior to plotting, we need to re-orient the positions to match the layout in other manuscript figures, which begins from the terminase genes. We follow the same steps as used in mutation_plots.txt. #These steps assume that mutation_plots has been run and the objects tempgtf_bob, newgtf_car, and tempgtf_ccs4 are still available in the workspace, as well as nbob, ncar, and nccs4.
+#Prior to plotting, we need to re-orient the positions to match the layout in other manuscript figures, which begins from the terminase genes. We follow the same steps as used in mutation_plots.R. #These steps assume that mutation_plots has been run and the objects tempgtf_bob, newgtf_car, and tempgtf_ccs4 are still available in the workspace, as well as nbob, ncar, and nccs4.
 bobdf = subset(rec.df, contig == 'Bob2')
 cardf = subset(rec.df, contig == 'Car')
 

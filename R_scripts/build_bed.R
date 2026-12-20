@@ -33,7 +33,7 @@ getregions<-function(depthfile, margin=0, minregion){
 	bobratio[bobratio==Inf] = 100
 	carratio[carratio==Inf] = 100
 
-	#Next, assign every position from the depthratio results to either Bob or Car. Require the ratio for the favored genome to exceed 1 by a "margin" to be counted (default=0). Loci below that threshold will be excluded (but #reads that read #through them can still be included) 
+	#Next, assign every position from the depthratio results to either Bob or Car. Require the ratio for the favored genome to exceed 1 by a "margin" to be counted (default=0). Loci below that threshold will be excluded (but #reads that read through them can still be included) 
 	
 	regiontype = rep("Uncertain", length(carratio))
 	regiontype[bobratio > (1+margin)] = "Bob2"
@@ -46,7 +46,7 @@ getregions<-function(depthfile, margin=0, minregion){
 	bedfile = bedfile[-nrow(bedfile),]
 	colnames(bedfile)=c("V1","V2","V3")
 	
-	#Now we just have to condense the bedfile and then at the end we'll subset to each type
+	# condense the bedfile and then subset to each type
 	
 	row = 1
 	short_bed = bedfile[1,]
@@ -100,7 +100,7 @@ getregions<-function(depthfile, margin=0, minregion){
 	return(results)
 }
 
-samplelist = c('S1M','S3M','S1I','S2I','S3I')  # We exclude S2M because it returns an error since this sample is 100% one phage without recombination.
+samplelist = c('S1M','S3M','S1I','S2I','S3I')  # We exclude S2M because it returns an error since this sample is 100% aligned to Bob.
 											   # We also tested this with the Dissimilar ("cousin") phages, but there was also no recombination detectable in the endpoint isolates with this approach.
 											   
 for(i in 1:length(samplelist)){

@@ -52,8 +52,6 @@ gbk2gtf <- function(gbkfile, name=NULL){
 
 darkpal = brewer.pal(8, 'Dark2')
 
-#add maps for isolate genomes so that we can overlay these on recombination plots
-#do not worry about rearranging genomes in any way for these, just do the quick annotations
 #First, write out the gtfs with products for annotating manually
 setwd("/mnt/d/Research/WhitesonCollab/Data/GoogleDrive")
 samplelist = c('S1M','S1I','S2M','S2I','S3M','S3I')  #just need sisters for now since no recombination in the cousins
@@ -115,10 +113,8 @@ genome_map <- function(gtffile, invert=FALSE, molecule){
 
 setwd("/mnt/d/Research/WhitesonCollab/Data/alignments")
 
-#Need to update recomplot to reorder as above
 
 recomplot<-function(sampleID, reorder=TRUE){
-	#easiest to build the new gtf first with code above
 	tempgtf = genome_map(paste0('/mnt/d/Research/WhitesonCollab/Data/GoogleDrive/',sampleID,'/gtf_wproducts.txt'), molecule=sampleID, invert = reorder)$tempgtf
 	bobfiles = dir(pattern = 'bob_regions.sort.depth')
 	bobfile = bobfiles[grep(sampleID, bobfiles)]

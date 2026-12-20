@@ -394,7 +394,7 @@ dev.off()
 
 test = (genome_car + theme(plot.margin = margin(0,1,-5,1)))/carmutplot
 #CCS4 for Cousins
-ccs4mutpos = list()  #none detected in the isolates?
+ccs4mutpos = list()  
 
 for(i in 1:length(vcflist_trimmed)){
 	tempccs4= grep('CCS4', vcflist_trimmed[[i]]$V1)

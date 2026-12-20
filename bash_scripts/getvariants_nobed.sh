@@ -3,11 +3,9 @@
 prefix=$1
 workdir=/mnt/d/Research/WhitesonCollab/Data
 reference=$workdir/references/$2
-#outdir=$workdir/variants
 outdir=$3
 aligndir=$3
-#bed1=$aligndir/$prefix\_bob.bed
-#bed2=$aligndir/$prefix\_car.bed
+
 inbam=$aligndir/$prefix.sort.bam
 
 gatk AddOrReplaceReadGroups \
@@ -26,5 +24,3 @@ gatk --java-options "-Xmx4g" HaplotypeCaller  \
    -I $inbam \
    -ploidy 1 \
    -O $outdir/$prefix\_output.g.vcf.gz
-#bcftools view -R $bed1 $outdir/$prefix\_output.g.vcf.gz -o $outdir/$prefix\_bob.vcf.gz -O z
-#bcftools view -R $bed2 $outdir/$prefix\_output.g.vcf.gz -o $outdir/$prefix\_car.vcf.gz -O z

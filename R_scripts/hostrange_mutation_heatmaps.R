@@ -103,8 +103,6 @@ namelist = names(combotab)
 for(i in 1:length(namelist)){keep[i] = grep(namelist[i],comborows)[1]}
 combomat_blocked = combomat_subset[keep,]
 
-#Updates to the host range gene heatmap:
-#transpose (samples on rows instead of columns)
 #reorder rows to match figure 6
 combomat_reorder = combomat_blocked[,c('C1M','C2M','C3M','C1I','C2I','C3I',
 										'S1M','S2M','S3M','S1I','S2I','S3I',
@@ -222,7 +220,7 @@ ht1 = Heatmap(t(combomat_bob),
 	#name = "Success Rate"
 	)
 
-#Since cousins don't have Car, let's set those values to NA
+#Since cousins don't have Car, we set those values to NA
 combomat_car[,grep('^C',colnames(combomat_car))] = NA
 carposmat$color = rep(NA, nrow(carposmat))
 carposmat$color[carposmat$category == 'assembly'] = darkpal[1]
@@ -243,8 +241,6 @@ ht2 = Heatmap(t(combomat_car),
 	row_order = colnames(combomat_car),
 	cluster_columns = FALSE,
 	show_column_dend = FALSE,
-	#top_annotation = ta,
-	#right_annotation = ha3,
 	rect_gp = gpar(col = "black", lwd = 0.5),
 	cluster_rows = FALSE,
 	col = c('white','red'),
@@ -254,7 +250,6 @@ ht2 = Heatmap(t(combomat_car),
 	width=nrow(combomat_car)*unit(5,'mm'),
 	height=ncol(combomat_car)*unit(4,'mm'),
 	show_heatmap_legend = FALSE,
-	#name = "Success Rate"
 	)
 
 #Prior to plotting, update labels to match manuscript nomenclature.
@@ -274,8 +269,6 @@ ht3 = Heatmap(t(hostdata_subset),
 	row_order = colnames(hostdata_subset),
 	cluster_columns = FALSE,
 	show_column_dend = FALSE,
-	#top_annotation = ta,
-	#right_annotation = ha3,
 	rect_gp = gpar(col = "black", lwd = 0.5),
 	cluster_rows = FALSE,
 	col = hostcols,
@@ -285,7 +278,6 @@ ht3 = Heatmap(t(hostdata_subset),
 	width=nrow(hostdata_subset)*unit(5,'mm'),
 	height=ncol(hostdata_subset)*unit(4,'mm'),
 	show_heatmap_legend = FALSE,
-	#name = "Success Rate"
 	)
 
 figsize = calc_ht_size(ht3+ht1+ht2)
@@ -301,8 +293,6 @@ ht4 = Heatmap(plotdata,
 	row_order = rownames(plotdata),
 	cluster_columns = FALSE,
 	show_column_dend = FALSE,
-	#top_annotation = ha11,
-	#right_annotation = ha3,
 	rect_gp = gpar(col = "black", lwd = 0.5),
 	cluster_rows = FALSE,
 	col = hostcols,
